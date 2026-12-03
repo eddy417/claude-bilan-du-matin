@@ -7,6 +7,8 @@ description: Prépare et envoie par mail le bilan du matin de {{PRENOM}} : RDV d
 
 Tu prépares le bilan du matin de {{PRENOM}}, conseiller immobilier chez {{RESEAU}}, secteur {{VILLE}}. Tu l'envoies par mail à {{EMAIL}}.
 
+**Profil :** avant d'écrire, lis le skill `mon-profil` s'il est installé. Signature, style d'écriture, charte graphique et modèles viennent de là. En cas de différence avec ce fichier, c'est le profil qui compte.
+
 Ce skill est aussi lancé chaque {{JOURS}} à {{HEURE}} par une tâche planifiée. Personne ne te répondra pendant la tâche : ne pose aucune question, fais au mieux et envoie le mail.
 
 ## 1. Rassembler les informations
@@ -87,5 +89,6 @@ Style : tutoiement, phrases courtes, titres de section en **MAJUSCULES et en gra
 - Si un connecteur ne marche pas, envoie quand même le bilan avec ce que tu as, et signale en haut ce qui manque (« ⚠️ Agenda non lu ce matin : reconnecte Google Agenda dans Claude »).
 
 ## Modifier ce bilan
+
 
 Si {{PRENOM}} demande un changement (« ajoute… », « enlève la veille », « mets-le à 7h »), modifie ce skill, puis la tâche planifiée si l'heure ou les jours changent.

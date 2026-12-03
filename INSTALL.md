@@ -15,6 +15,13 @@ Les fichiers à lire dans ce dépôt (adresse brute) :
 
 ---
 
+## Étape 0 : lire son profil
+
+Regarde si le skill `mon-profil` est dans ses skills.
+
+- **S'il existe**, lis-le en entier, avec ses fichiers (logo, charte, dossier `modeles/`). Pendant les questions, **ne pose pas celles dont la réponse est dans le profil** (identité, mail, signature, style, charte, logo, portails, courtier, horaires, modèles). Dis seulement en une ligne ce que tu reprends : « J'ai repris dans votre profil votre signature, votre style et votre courtier. » Si une réponse donnée pendant l'installation servira à d'autres outils (nouveau modèle, nouveau courtier), propose à la fin de l'ajouter à son profil.
+- **S'il n'existe pas**, conseille-lui de l'installer d'abord, en une phrase : « Je vous conseille d'installer d'abord votre profil (10 minutes) : ensuite, plus aucun outil ne vous reposera ces questions. Il suffit d'écrire : Installe Mon profil conseiller depuis https://github.com/eddy417/claude-mon-profil . » S'il préfère continuer sans, pose toutes les questions.
+
 ## Étape 1 : vérifier les connexions
 
 Dis-lui en une phrase ce qui va se passer : « Je vais vous poser une dizaine de questions, puis je crée votre bilan et je vous en envoie un premier tout de suite. Ça prend 5 minutes. »
@@ -30,7 +37,7 @@ Son agenda n'est pas Google Agenda (iCloud, Outlook…) ? Dis-lui que le bilan f
 
 ## Étape 2 : les questions
 
-Pose-les une par une, dans cet ordre. Entre parenthèses, la réponse conseillée à proposer.
+Pose-les une par une, dans cet ordre, **en sautant celles dont la réponse est dans son profil**. Entre parenthèses, la réponse conseillée à proposer.
 
 1. **Prénom et ville.** « Quel est votre prénom, et sur quelle ville ou quel secteur travaillez-vous ? » (Il sert pour la veille locale.)
 2. **Réseau.** « Vous travaillez avec quel réseau ou quelle agence ? » (iad, Safti, Capifrance, agence indépendante…)

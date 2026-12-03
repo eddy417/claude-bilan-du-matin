@@ -13,6 +13,8 @@ Chaque matin, à l'heure que vous choisissez, Claude vous envoie **un mail avec 
 
 Un exemple est dans [modele/exemple-bilan.md](modele/exemple-bilan.md).
 
+> 👤 **Installez d'abord [Mon profil conseiller](https://github.com/eddy417/claude-mon-profil)** : votre identité, votre style et votre charte. Ensuite, cet outil ne vous pose que les questions qui lui sont propres.
+
 ## Ce qu'il vous faut
 
 - Un abonnement **Claude Pro** (ou plus).
