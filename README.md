@@ -40,7 +40,8 @@ Quand Claude demande l'autorisation d'envoyer le mail, choisissez **« Toujours 
 
 - **Votre ordinateur peut rester éteint** : la tâche tourne sur les serveurs de Claude, à condition qu'aucun dossier de l'ordinateur n'y soit attaché.
 - **Claude ne fait que lire** vos mails et votre agenda. Il n'envoie le bilan qu'à vous, jamais à vos clients.
-- **Pour modifier votre bilan**, écrivez simplement à Claude : « change l'heure de mon bilan à 7h », « enlève la veille », « ajoute les mails de mon notaire en urgent ».
+- **Pour modifier** : dans l'app Claude, **Personnaliser → Skills**, menu **⋯** à côté de « bilan-du-matin », puis **Modifier avec Claude**. Dites ce qu'il faut changer (« enlève la veille », « ajoute les mails de mon notaire en urgent ») : c'est enregistré tout de suite. Vous pouvez aussi le demander dans une conversation ; Claude propose la mise à jour avec un bouton à cliquer.
+- **Pour changer l'heure ou les jours** : **Cowork → Planifiés**, puis modifiez la tâche.
 - **Pour l'arrêter** : **Cowork → Planifiés**, puis mettez la tâche en pause ou supprimez-la.
 
 ---

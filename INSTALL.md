@@ -72,7 +72,7 @@ Suis maintenant les instructions de son skill, comme si c'était le matin, et en
 
 Au moment de l'envoi, Claude va lui demander l'autorisation d'envoyer le mail. Dis-lui de choisir **« Toujours autoriser »** pour l'envoi de mails. Sinon, la tâche du matin restera bloquée en attente de son accord.
 
-Demande-lui s'il a bien reçu le mail et si quelque chose doit changer. Si oui, modifie son skill, refais l'archive et donne-lui la nouvelle version à importer (elle remplace l'ancienne).
+Demande-lui s'il a bien reçu le mail et si quelque chose doit changer. Si oui, modifie son skill : enregistre la mise à jour directement si ton outil le permet (bouton « Enregistrer » ou « Mettre à jour le skill ») ; sinon refais l'archive et donne-lui la nouvelle version à importer (elle remplace l'ancienne). Demande-lui ensuite de vérifier dans **Personnaliser → Skills** que la nouvelle version est bien là.
 
 ## Étape 5 : créer la tâche planifiée
 
@@ -87,7 +87,8 @@ Crée une tâche planifiée avec ton outil de planification. Si tu n'en as pas, 
 
 Termine par un message court :
 - son bilan arrivera chaque [jours] à [heure] ;
-- pour le modifier, il lui suffit d'écrire par exemple « change l'heure de mon bilan à 7h » ou « ajoute les mails de mon notaire en urgent » ;
+- pour le modifier : **Personnaliser → Skills**, menu **⋯** à côté de « bilan-du-matin », puis **Modifier avec Claude**, et dire ce qu'il faut changer (« ajoute les mails de mon notaire en urgent », « enlève la veille »). On peut aussi le demander dans une conversation : Claude propose la mise à jour avec un bouton à cliquer ;
+- pour changer l'heure ou les jours : **Cowork → Planifiés**, puis modifier la tâche ;
 - pour l'arrêter : **Cowork → Planifiés**, puis mettre la tâche en pause ou la supprimer.
 
 ## Règles

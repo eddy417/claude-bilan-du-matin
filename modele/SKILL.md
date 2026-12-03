@@ -91,4 +91,6 @@ Style : tutoiement, phrases courtes, titres de section en **MAJUSCULES et en gra
 ## Modifier ce bilan
 
 
-Si {{PRENOM}} demande un changement (« ajoute… », « enlève la veille », « mets-le à 7h »), modifie ce skill, puis la tâche planifiée si l'heure ou les jours changent.
+Si {{PRENOM}} demande un changement (« ajoute… », « enlève la veille », « mets-le à 7h »), modifie ce skill. Si l'heure ou les jours changent, modifie aussi la tâche planifiée si tu le peux ; sinon, dis-lui de le faire dans **Cowork → Planifiés**.
+
+Pour enregistrer le changement : mets à jour ce skill directement si ton outil le permet (bouton « Enregistrer » ou « Mettre à jour le skill »). Sinon, donne à {{PRENOM}} la nouvelle version (archive `.zip`) à importer, et rappelle-lui le plus simple pour la prochaine fois : **Personnaliser → Skills → ⋯ → Modifier avec Claude**.
